@@ -3,7 +3,7 @@
 **Senior Technical Product Manager (TPM) | AI Product Manager | Agile Product Leader**  
 📍 Berlin, Germany • 🎓 M.Sc. in Electronics & Communication Engineering • 💼 17+ Years in Tech
 
-I bridge deep software engineering roots with strategic product management—specializing in **AI-driven automation, high-scale consumer platforms (2M+ users), and microservices modernization**.
+I bridge deep software engineering roots from global telecom leaders (Ericsson, Huawei, Turkcell) with strategic product management—specializing in AI-driven automation, high-scale consumer platforms (2M+ users), and microservices modernization.
 
 ---
 
